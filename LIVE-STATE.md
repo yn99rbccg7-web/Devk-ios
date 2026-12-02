@@ -1,9 +1,10 @@
 # LIVE STATE
 
-Auto-generated. Refreshed 2026-12-02T04:50:42Z
+Auto-generated. Refreshed 2026-12-02T04:55:50Z
 
 ## recent runs
 ```
+2026-12-02T04:50:46Z  pages build and deployment  dynamic  completed/success  d8db7ce
 2026-12-02T04:45:39Z  pages build and deployment  dynamic  completed/success  dcda94c
 2026-12-02T04:40:30Z  pages build and deployment  dynamic  completed/success  1fbf466
 2026-12-02T04:35:23Z  pages build and deployment  dynamic  completed/success  644bfad
@@ -15,7 +16,6 @@ Auto-generated. Refreshed 2026-12-02T04:50:42Z
 2026-12-02T04:04:36Z  pages build and deployment  dynamic  completed/success  099a6ef
 2026-12-02T03:59:28Z  pages build and deployment  dynamic  completed/success  87b94ee
 2026-12-02T03:54:20Z  pages build and deployment  dynamic  completed/success  db67069
-2026-12-02T03:49:12Z  pages build and deployment  dynamic  completed/success  06404b4
 ```
 
 ## artifacts
@@ -24,6 +24,7 @@ Auto-generated. Refreshed 2026-12-02T04:50:42Z
 2026-12-02T04:35:35Z  github-pages  6645024  expires 2026-12-03T04:35:34Z  id=15571261955
 2026-12-02T04:30:26Z  github-pages  6645027  expires 2026-12-03T04:30:24Z  id=15570812579
 2026-12-02T04:40:39Z  github-pages  6645022  expires 2026-12-03T04:40:38Z  id=15570624748
+2026-12-02T04:50:56Z  github-pages  6645023  expires 2026-12-03T04:50:54Z  id=15570588955
 2026-12-02T04:15:04Z  github-pages  6645082  expires 2026-12-03T04:15:03Z  id=15570096790
 2026-12-02T04:25:18Z  github-pages  6645033  expires 2026-12-03T04:25:16Z  id=15570009326
 2026-12-02T04:20:10Z  github-pages  6645024  expires 2026-12-03T04:20:08Z  id=15569124421
@@ -44,7 +45,6 @@ Auto-generated. Refreshed 2026-12-02T04:50:42Z
 2026-12-02T03:03:14Z  github-pages  6645117  expires 2026-12-03T03:03:13Z  id=15565516602
 2026-12-02T02:58:03Z  github-pages  6645123  expires 2026-12-03T02:58:01Z  id=15565293603
 2026-12-02T02:37:31Z  github-pages  6645070  expires 2026-12-03T02:37:29Z  id=15564557117
-2026-12-02T02:42:40Z  github-pages  6645117  expires 2026-12-03T02:42:38Z  id=15564533371
 ```
 
 ## newest Deck-signed-ipa embedded profile
