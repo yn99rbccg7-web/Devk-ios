@@ -1,9 +1,10 @@
 # LIVE STATE
 
-Auto-generated. Refreshed 2026-12-03T07:58:05Z
+Auto-generated. Refreshed 2026-12-03T08:03:09Z
 
 ## recent runs
 ```
+2026-12-03T07:58:09Z  pages build and deployment  dynamic  completed/success  28522ae
 2026-12-03T07:53:05Z  pages build and deployment  dynamic  completed/success  cead51f
 2026-12-03T07:48:01Z  pages build and deployment  dynamic  completed/success  3110544
 2026-12-03T07:42:58Z  pages build and deployment  dynamic  completed/success  c05044d
@@ -15,11 +16,11 @@ Auto-generated. Refreshed 2026-12-03T07:58:05Z
 2026-12-03T07:12:34Z  pages build and deployment  dynamic  completed/success  3e1afa7
 2026-12-03T07:07:30Z  pages build and deployment  dynamic  completed/success  da4352d
 2026-12-03T07:02:25Z  pages build and deployment  dynamic  completed/success  c4a441b
-2026-12-03T06:57:10Z  handoff-listener  schedule  in_progress/  eccc762
 ```
 
 ## artifacts
 ```
+2026-12-03T07:58:19Z  github-pages  6644996  expires 2026-12-04T07:58:18Z  id=15697990426
 2026-12-03T07:48:11Z  github-pages  6644995  expires 2026-12-04T07:48:10Z  id=15697498452
 2026-12-03T07:53:17Z  github-pages  6644990  expires 2026-12-04T07:53:15Z  id=15697198286
 2026-12-03T07:38:03Z  github-pages  6644983  expires 2026-12-04T07:38:02Z  id=15696786315
