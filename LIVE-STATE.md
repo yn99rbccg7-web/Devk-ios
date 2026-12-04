@@ -1,10 +1,12 @@
 # LIVE STATE
 
-Auto-generated. Refreshed 2026-12-04T18:36:17Z
+Auto-generated. Refreshed 2026-12-04T20:45:25Z
 
 ## recent runs
 ```
-2026-12-04T18:36:11Z  handoff-live  schedule  in_progress/  ffcade5
+2026-12-04T20:40:12Z  handoff-listener  schedule  in_progress/  2dbaacb
+2026-12-04T18:36:22Z  pages build and deployment  dynamic  completed/success  2dbaacb
+2026-12-04T18:36:11Z  handoff-live  schedule  completed/success  ffcade5
 2026-12-04T09:52:22Z  pages build and deployment  dynamic  completed/success  ffcade5
 2026-12-04T09:52:13Z  handoff-live  schedule  completed/success  ab93a0f
 2026-12-04T09:51:53Z  pages build and deployment  dynamic  completed/cancelled  ab93a0f
@@ -14,12 +16,11 @@ Auto-generated. Refreshed 2026-12-04T18:36:17Z
 2026-12-04T09:31:34Z  pages build and deployment  dynamic  completed/success  11d1e2f
 2026-12-04T09:26:30Z  pages build and deployment  dynamic  completed/success  ed3c1b3
 2026-12-04T09:21:24Z  pages build and deployment  dynamic  completed/success  dafd553
-2026-12-04T09:16:19Z  pages build and deployment  dynamic  completed/success  485bd6f
-2026-12-04T09:11:14Z  pages build and deployment  dynamic  completed/success  eb287a1
 ```
 
 ## artifacts
 ```
+2026-12-04T18:36:32Z  github-pages  6645005  expires 2026-12-05T18:36:30Z  id=15873474210
 2026-12-04T09:47:02Z  github-pages  6645030  expires 2026-12-05T09:47:00Z  id=15828895509
 2026-12-04T09:41:52Z  github-pages  6645033  expires 2026-12-05T09:41:51Z  id=15828531308
 2026-12-04T09:36:50Z  github-pages  6645033  expires 2026-12-05T09:36:48Z  id=15828395298
@@ -44,7 +45,6 @@ Auto-generated. Refreshed 2026-12-04T18:36:17Z
 2026-12-04T08:10:25Z  github-pages  6645053  expires 2026-12-05T08:10:24Z  id=15821938018
 2026-12-04T08:00:16Z  github-pages  6645044  expires 2026-12-05T08:00:15Z  id=15821006543
 2026-12-04T08:15:32Z  github-pages  6645052  expires 2026-12-05T08:15:31Z  id=15820689160
-2026-12-04T07:55:14Z  github-pages  6645040  expires 2026-12-05T07:55:12Z  id=15820496522
 ```
 
 ## newest Deck-signed-ipa embedded profile
