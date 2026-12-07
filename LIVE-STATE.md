@@ -1,10 +1,12 @@
 # LIVE STATE
 
-Auto-generated. Refreshed 2026-12-06T23:01:33Z
+Auto-generated. Refreshed 2026-12-07T04:13:59Z
 
 ## recent runs
 ```
-2026-12-06T23:01:27Z  handoff-live  schedule  in_progress/  9dd53d9
+2026-12-07T04:13:49Z  handoff-live  schedule  in_progress/  80c1095
+2026-12-06T23:01:37Z  pages build and deployment  dynamic  completed/success  80c1095
+2026-12-06T23:01:27Z  handoff-live  schedule  completed/success  9dd53d9
 2026-12-06T22:59:16Z  pages build and deployment  dynamic  completed/success  9dd53d9
 2026-12-06T22:54:09Z  pages build and deployment  dynamic  completed/success  f03dd88
 2026-12-06T22:49:01Z  pages build and deployment  dynamic  completed/success  77dbb06
@@ -14,12 +16,11 @@ Auto-generated. Refreshed 2026-12-06T23:01:33Z
 2026-12-06T22:28:29Z  pages build and deployment  dynamic  completed/success  04016a1
 2026-12-06T22:23:22Z  pages build and deployment  dynamic  completed/success  3b40581
 2026-12-06T22:18:13Z  pages build and deployment  dynamic  completed/success  5af4810
-2026-12-06T22:13:05Z  pages build and deployment  dynamic  completed/success  48dced5
-2026-12-06T22:07:58Z  pages build and deployment  dynamic  completed/success  2f5f136
 ```
 
 ## artifacts
 ```
+2026-12-06T23:01:48Z  github-pages  6645041  expires 2026-12-07T23:01:46Z  id=16014656544
 2026-12-06T22:59:28Z  github-pages  6644208  expires 2026-12-07T22:59:27Z  id=16014052351
 2026-12-06T22:54:19Z  github-pages  6645033  expires 2026-12-07T22:54:18Z  id=16013997831
 2026-12-06T22:38:56Z  github-pages  6645025  expires 2026-12-07T22:38:54Z  id=16013496568
@@ -44,7 +45,6 @@ Auto-generated. Refreshed 2026-12-06T23:01:33Z
 2026-12-06T20:56:17Z  github-pages  6645040  expires 2026-12-07T20:56:15Z  id=16009460924
 2026-12-06T21:11:40Z  github-pages  6645077  expires 2026-12-07T21:11:40Z  id=16009453998
 2026-12-06T21:01:23Z  github-pages  6645074  expires 2026-12-07T21:01:23Z  id=16008822759
-2026-12-06T21:06:32Z  github-pages  6645077  expires 2026-12-07T21:06:31Z  id=16008813410
 ```
 
 ## newest Deck-signed-ipa embedded profile
