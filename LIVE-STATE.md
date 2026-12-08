@@ -1,10 +1,12 @@
 # LIVE STATE
 
-Auto-generated. Refreshed 2026-12-08T15:55:49Z
+Auto-generated. Refreshed 2026-12-08T18:09:58Z
 
 ## recent runs
 ```
-2026-12-08T15:55:43Z  handoff-live  schedule  queued/  4e8b998
+2026-12-08T18:04:47Z  handoff-listener  schedule  in_progress/  cf61ed6
+2026-12-08T15:55:54Z  pages build and deployment  dynamic  completed/success  cf61ed6
+2026-12-08T15:55:43Z  handoff-live  schedule  completed/success  4e8b998
 2026-12-08T04:32:01Z  pages build and deployment  dynamic  completed/success  4e8b998
 2026-12-08T04:31:52Z  handoff-live  schedule  completed/success  d927dde
 2026-12-08T04:29:56Z  pages build and deployment  dynamic  completed/success  d927dde
@@ -14,12 +16,11 @@ Auto-generated. Refreshed 2026-12-08T15:55:49Z
 2026-12-08T04:09:41Z  pages build and deployment  dynamic  completed/success  831a179
 2026-12-08T04:04:37Z  pages build and deployment  dynamic  completed/success  d6442db
 2026-12-08T03:59:33Z  pages build and deployment  dynamic  completed/success  912bfad
-2026-12-08T03:54:29Z  pages build and deployment  dynamic  completed/success  7261cd6
-2026-12-08T03:49:25Z  pages build and deployment  dynamic  completed/success  7da6a3c
 ```
 
 ## artifacts
 ```
+2026-12-08T15:56:05Z  github-pages  6645034  expires 2026-12-09T15:56:04Z  id=16182984869
 2026-12-08T04:32:10Z  github-pages  6645033  expires 2026-12-09T04:32:09Z  id=16135805555
 2026-12-08T04:25:00Z  github-pages  6645024  expires 2026-12-09T04:25:00Z  id=16134933004
 2026-12-08T04:30:03Z  github-pages  6645018  expires 2026-12-09T04:30:02Z  id=16134822210
@@ -44,7 +45,6 @@ Auto-generated. Refreshed 2026-12-08T15:55:49Z
 2026-12-08T02:48:51Z  github-pages  6645081  expires 2026-12-09T02:48:49Z  id=16129725888
 2026-12-08T02:38:42Z  github-pages  6645035  expires 2026-12-09T02:38:41Z  id=16128882163
 2026-12-08T02:33:39Z  github-pages  6645070  expires 2026-12-09T02:33:37Z  id=16127924592
-2026-12-08T02:43:54Z  github-pages  6644246  expires 2026-12-09T02:43:52Z  id=16127843983
 ```
 
 ## newest Deck-signed-ipa embedded profile
