@@ -1,10 +1,12 @@
 # LIVE STATE
 
-Auto-generated. Refreshed 2026-12-08T04:31:57Z
+Auto-generated. Refreshed 2026-12-08T15:55:49Z
 
 ## recent runs
 ```
-2026-12-08T04:31:52Z  handoff-live  schedule  in_progress/  d927dde
+2026-12-08T15:55:43Z  handoff-live  schedule  queued/  4e8b998
+2026-12-08T04:32:01Z  pages build and deployment  dynamic  completed/success  4e8b998
+2026-12-08T04:31:52Z  handoff-live  schedule  completed/success  d927dde
 2026-12-08T04:29:56Z  pages build and deployment  dynamic  completed/success  d927dde
 2026-12-08T04:24:52Z  pages build and deployment  dynamic  completed/success  3eb5708
 2026-12-08T04:19:48Z  pages build and deployment  dynamic  completed/success  c0939a0
@@ -14,12 +16,11 @@ Auto-generated. Refreshed 2026-12-08T04:31:57Z
 2026-12-08T03:59:33Z  pages build and deployment  dynamic  completed/success  912bfad
 2026-12-08T03:54:29Z  pages build and deployment  dynamic  completed/success  7261cd6
 2026-12-08T03:49:25Z  pages build and deployment  dynamic  completed/success  7da6a3c
-2026-12-08T03:44:21Z  pages build and deployment  dynamic  completed/success  c2380d0
-2026-12-08T03:39:18Z  pages build and deployment  dynamic  completed/success  604afc8
 ```
 
 ## artifacts
 ```
+2026-12-08T04:32:10Z  github-pages  6645033  expires 2026-12-09T04:32:09Z  id=16135805555
 2026-12-08T04:25:00Z  github-pages  6645024  expires 2026-12-09T04:25:00Z  id=16134933004
 2026-12-08T04:30:03Z  github-pages  6645018  expires 2026-12-09T04:30:02Z  id=16134822210
 2026-12-08T04:19:57Z  github-pages  6645024  expires 2026-12-09T04:19:56Z  id=16134716002
@@ -44,7 +45,6 @@ Auto-generated. Refreshed 2026-12-08T04:31:57Z
 2026-12-08T02:38:42Z  github-pages  6645035  expires 2026-12-09T02:38:41Z  id=16128882163
 2026-12-08T02:33:39Z  github-pages  6645070  expires 2026-12-09T02:33:37Z  id=16127924592
 2026-12-08T02:43:54Z  github-pages  6644246  expires 2026-12-09T02:43:52Z  id=16127843983
-2026-12-08T02:28:36Z  github-pages  6645076  expires 2026-12-09T02:28:35Z  id=16127754152
 ```
 
 ## newest Deck-signed-ipa embedded profile
