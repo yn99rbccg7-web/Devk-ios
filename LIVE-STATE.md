@@ -1,9 +1,10 @@
 # LIVE STATE
 
-Auto-generated. Refreshed 2026-12-23T07:04:26Z
+Auto-generated. Refreshed 2026-12-23T07:09:31Z
 
 ## recent runs
 ```
+2026-12-23T07:04:30Z  pages build and deployment  dynamic  completed/success  3e72e8c
 2026-12-23T06:59:24Z  pages build and deployment  dynamic  completed/success  4c4037f
 2026-12-23T06:54:19Z  pages build and deployment  dynamic  completed/success  5e913cd
 2026-12-23T06:49:14Z  pages build and deployment  dynamic  completed/success  d5bf639
@@ -15,12 +16,12 @@ Auto-generated. Refreshed 2026-12-23T07:04:26Z
 2026-12-23T06:18:43Z  pages build and deployment  dynamic  completed/success  4d21188
 2026-12-23T06:13:37Z  pages build and deployment  dynamic  completed/success  4751ad6
 2026-12-23T06:08:32Z  pages build and deployment  dynamic  completed/success  47d4fea
-2026-12-23T06:03:27Z  pages build and deployment  dynamic  completed/success  f356a2c
 ```
 
 ## artifacts
 ```
 2026-12-23T06:59:39Z  github-pages  6645997  expires 2026-12-24T06:59:37Z  id=17636622615
+2026-12-23T07:04:42Z  github-pages  6645995  expires 2026-12-24T07:04:41Z  id=17636562401
 2026-12-23T06:49:28Z  github-pages  6646032  expires 2026-12-24T06:49:27Z  id=17636390541
 2026-12-23T06:44:20Z  github-pages  6646032  expires 2026-12-24T06:44:19Z  id=17636295210
 2026-12-23T06:54:47Z  github-pages  6646310  expires 2026-12-24T06:54:45Z  id=17635293481
@@ -44,7 +45,6 @@ Auto-generated. Refreshed 2026-12-23T07:04:26Z
 2026-12-23T00:32:20Z  github-pages  6646339  expires 2026-12-24T00:32:17Z  id=17611840142
 2026-12-23T00:47:17Z  github-pages  6646020  expires 2026-12-24T00:47:15Z  id=17611642072
 2026-12-23T00:37:27Z  github-pages  6646342  expires 2026-12-24T00:37:25Z  id=17611291927
-2026-12-23T00:42:13Z  github-pages  6646008  expires 2026-12-24T00:42:11Z  id=17611179555
 ```
 
 ## newest Deck-signed-ipa embedded profile
