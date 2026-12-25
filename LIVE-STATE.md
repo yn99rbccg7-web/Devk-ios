@@ -1,10 +1,12 @@
 # LIVE STATE
 
-Auto-generated. Refreshed 2026-12-25T19:58:51Z
+Auto-generated. Refreshed 2026-12-25T22:48:23Z
 
 ## recent runs
 ```
-2026-12-25T19:58:42Z  handoff-live  schedule  in_progress/  8b87d35
+2026-12-25T22:43:12Z  handoff-listener  schedule  in_progress/  ae866c6
+2026-12-25T19:58:55Z  pages build and deployment  dynamic  completed/success  ae866c6
+2026-12-25T19:58:42Z  handoff-live  schedule  completed/success  8b87d35
 2026-12-25T14:18:09Z  pages build and deployment  dynamic  completed/success  8b87d35
 2026-12-25T14:17:53Z  handoff-live  schedule  completed/success  c792b74
 2026-12-25T14:15:57Z  pages build and deployment  dynamic  completed/success  c792b74
@@ -14,12 +16,11 @@ Auto-generated. Refreshed 2026-12-25T19:58:51Z
 2026-12-25T13:55:44Z  pages build and deployment  dynamic  completed/success  acad569
 2026-12-25T13:50:41Z  pages build and deployment  dynamic  completed/success  5f32839
 2026-12-25T13:45:37Z  pages build and deployment  dynamic  completed/success  70c5a49
-2026-12-25T13:40:34Z  pages build and deployment  dynamic  completed/success  caa1c4e
-2026-12-25T13:35:31Z  pages build and deployment  dynamic  completed/success  4415af9
 ```
 
 ## artifacts
 ```
+2026-12-25T19:59:07Z  github-pages  6646016  expires 2026-12-26T19:59:05Z  id=17870205094
 2026-12-25T14:18:33Z  github-pages  6646352  expires 2026-12-26T14:18:31Z  id=17853870935
 2026-12-25T14:11:07Z  github-pages  6646017  expires 2026-12-26T14:11:06Z  id=17853685118
 2026-12-25T14:06:22Z  github-pages  6646337  expires 2026-12-26T14:06:20Z  id=17853440523
@@ -44,7 +45,6 @@ Auto-generated. Refreshed 2026-12-25T19:58:51Z
 2026-12-25T06:03:25Z  github-pages  6646028  expires 2026-12-26T06:03:24Z  id=17828024492
 2026-12-25T00:17:56Z  github-pages  6646349  expires 2026-12-26T00:17:54Z  id=17812120971
 2026-12-24T23:59:33Z  github-pages  6646015  expires 2026-12-25T23:59:32Z  id=17811240194
-2026-12-25T00:04:37Z  github-pages  6646016  expires 2026-12-26T00:04:35Z  id=17810858557
 ```
 
 ## newest Deck-signed-ipa embedded profile
